@@ -1,0 +1,418 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+scroll-behavior:smooth;
+}
+
+body{
+background:black;
+color:white;
+}
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 80px;
+background:black;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+}
+
+.logo{
+font-size:26px;
+}
+
+.dot{
+color:red;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0;
+height:2px;
+bottom:-5px;
+left:0;
+background:linear-gradient(90deg,#00f2ff,#00ff9c);
+transition:0.4s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* HERO */
+
+.hero{
+margin-top:100px;
+height:90vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+.profile{
+width:260px;
+height:260px;
+border-radius:50%;
+border:4px solid red;
+margin-bottom:20px;
+}
+
+.typing{
+font-size:70px;
+font-family:'Dancing Script',cursive;
+}
+
+.role{
+color:red;
+}
+
+/* TITLES */
+
+.title{
+text-align:center;
+font-size:40px;
+margin-top:80px;
+}
+
+.title span{
+color:red;
+}
+
+.red{
+color:red;
+}
+
+/* BOXES */
+
+.about-box,
+.skill-card,
+.project-card,
+.resume-box,
+.contact-card,
+.cp-box{
+
+border:1px solid red;
+background:#111;
+transition:0.3s;
+
+}
+
+.about-box:hover,
+.skill-card:hover,
+.project-card:hover,
+.resume-box:hover,
+.contact-card:hover,
+.cp-box:hover{
+
+box-shadow:0 0 15px red;
+transform:translateY(-8px);
+
+}
+
+/* ABOUT */
+
+.about-box{
+width:60%;
+margin:auto;
+margin-top:30px;
+padding:30px;
+border-radius:10px;
+}
+
+/* SKILLS */
+
+.skills-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.skill-card{
+padding:30px;
+border-radius:15px;
+width:300px;
+text-align:center;
+}
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+margin-top:20px;
+}
+
+.tags span{
+border:1px solid white;
+padding:6px 14px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.tags span:hover{
+border:1px solid red;
+color:red;
+box-shadow:0 0 10px red;
+}
+
+/* PROJECT */
+
+.project-card{
+width:350px;
+margin:40px auto;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+/* CP */
+
+.cp-container{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+}
+
+.cp-box{
+padding:30px 60px;
+border-radius:10px;
+text-decoration:none;
+color:white;
+}
+
+/* RESUME */
+
+.resume-box{
+width:600px;
+margin:40px auto;
+padding:50px;
+border-radius:20px;
+text-align:center;
+}
+
+.resume-icon{
+font-size:40px;
+color:#00e5ff;
+}
+
+/* CONTACT */
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.contact-card{
+padding:30px;
+border-radius:15px;
+width:250px;
+text-align:center;
+}
+
+.contact-card p{
+font-size:13px;
+word-break:break-all;
+}
+
+/* SCROLL */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+.red-word{
+color:red;
+text-shadow:0 0 10px red;
+}
+.red-word{
+color:red;
+text-shadow:0 0 8px red;
+}
+/* icons size */
+
+.contact-card i{
+font-size:30px;
+margin-bottom:10px;
+}
+
+/* linkedin color */
+
+.linkedin{
+color:#0A66C2 !important;
+}
+
+/* gmail color */
+
+.gmail{
+color:#EA4335 !important;
+}
+/* projects */
+
+.projects-container{
+display:flex;
+justify-content:center;
+margin-top:30px;
+}
+
+.project-card{
+background:#111;
+border:2px solid red;
+padding:25px;
+border-radius:12px;
+text-align:center;
+width:300px;
+color:white;
+transition:0.3s;
+}
+
+.project-card:hover{
+box-shadow:0 0 20px red;
+transform:scale(1.05);
+}
+
+/* buttons */
+
+.project-links{
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+padding:6px 14px;
+margin:4px;
+border:1px solid white;
+border-radius:6px;
+text-decoration:none;
+color:white;
+font-size:13px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:red;
+box-shadow:0 0 10px red;
+}
+/* PROJECT SECTION */
+
+.projects-container{
+
+display:flex;
+
+justify-content:center;
+
+margin-top:40px;
+
+}
+
+.project-card{
+
+background:#111;
+
+border:2px solid red;
+
+padding:25px;
+
+border-radius:12px;
+
+width:320px;
+
+text-align:center;
+
+transition:0.3s;
+
+}
+
+.project-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px red;
+
+}
+
+.tech{
+
+color:white;
+
+opacity:0.8;
+
+margin:5px 0;
+
+}
+
+/* buttons */
+
+.project-links{
+
+margin-top:15px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:6px 14px;
+
+margin:5px;
+
+border:1px solid white;
+
+border-radius:6px;
+
+text-decoration:none;
+
+color:white;
+
+font-size:13px;
+
+transition:0.3s;
+
+}
+
+.btn:hover{
+
+background:red;
+
+box-shadow:0 0 10px red;
+
+}
