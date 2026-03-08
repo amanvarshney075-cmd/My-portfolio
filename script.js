@@ -1,5 +1,8 @@
-const text = "Aman Varshney";
+/* ===============================
+   Typing Animation
+================================ */
 
+const text = "Aman Varshney";
 let index = 0;
 
 function type(){
@@ -18,6 +21,11 @@ setTimeout(type,120);
 
 type();
 
+
+
+/* ===============================
+   Particles Background
+================================ */
 
 particlesJS("particles-js",{
 
@@ -49,15 +57,20 @@ speed:2
 });
 
 
+
+/* ===============================
+   Scroll Reveal Animation
+================================ */
+
 function reveal(){
 
-let reveals=document.querySelectorAll(".reveal");
+let reveals = document.querySelectorAll(".reveal");
 
-for(let i=0;i<reveals.length;i++){
+for(let i = 0; i < reveals.length; i++){
 
-let windowHeight=window.innerHeight;
+let windowHeight = window.innerHeight;
 
-let elementTop=reveals[i].getBoundingClientRect().top;
+let elementTop = reveals[i].getBoundingClientRect().top;
 
 if(elementTop < windowHeight - 100){
 
@@ -69,4 +82,4 @@ reveals[i].classList.add("active");
 
 }
 
-window.addEventListener("scroll",reveal);
+window.addEventListener("scroll", reveal);
